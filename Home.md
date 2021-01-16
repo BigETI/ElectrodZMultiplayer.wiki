@@ -92,7 +92,7 @@ This message requests creating and joining a lobby.
     "minUserCount": 4,
     "maxUserCount": 8,
     "isStartingGameAutomatically": true,
-    "gameMode": "default",
+    "gameMode": "Default",
     "gameModeRules": {}
 }
 ```
@@ -269,6 +269,7 @@ This message requests stopping your game
 | `rotation` | This parameter specifies the current rotation of your character. (See [Quaternion](#Quaternion)) (optional)          |
 | `velocity` | This parameter specifies the current velocity of your character. (See [3D vector](#3D-vector)) (optional)            |
 | `actions`  | This parameter specifies the performed game actions of your character. (See [Game action](#Game-actions)) (optional) |
+| `entities` | This parameter specifies entities to update. (See [Entity](#Entity)) (optional)                                      |
 
 #### Example
 
@@ -491,7 +492,7 @@ This message signals an user game color being changed.
 
 ```json
 {
-    "type": "UserLobbyColorChanged",
+    "type": "UserGameColorChanged",
     "guid": "aeefe0df-900c-4bd5-9289-7db0d9d899ac",
     "newGameColor": "Default"
 }
@@ -545,7 +546,7 @@ This message signals that the lobby has requested restarting the game.
 
 ```json
 {
-    "type": "RequestRestartGame",
+    "type": "GameRestartRequested",
     "time": 5.0
 }
 ```
@@ -562,7 +563,7 @@ This message signals that the lobby has requested stopping the game.
 
 ```json
 {
-    "type": "RequestStopGame",
+    "type": "GameStopRequested",
     "time": 5.0
 }
 ```
@@ -715,7 +716,7 @@ This message signals an error.
 
 ```json
 {
-    "x" 0.0,
+    "x": 0.0,
     "y": 0.0,
     "z": 0.0
 }
