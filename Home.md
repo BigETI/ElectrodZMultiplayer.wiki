@@ -144,30 +144,13 @@ This message requests changing your username.
 }
 ```
 
-### `ChangeUserGameColor`
-
-This message requests changing your user game color.
-
-| Parameters         | Description                                                                                        |
-| ------------------ | -------------------------------------------------------------------------------------------------- |
-| `newUserGameColor` | This parameter specifies the user game color you want to change to. See [Game colors](Game-colors) |
-
-#### Example
-
-```json
-{
-    "type": "ChangeUserLobbyColor",
-    "newUserGameColor": "Default",
-}
-```
-
 ### `ChangeUserLobbyColor`
 
 This message requests changing your user lobby color.
 
 | Parameters          | Description                                                                                           |
 | ------------------- | ----------------------------------------------------------------------------------------------------- |
-| `newUserLobbyColor` | This parameter specifies the user lobby color you want to change to. See [Color format](Color-format) |
+| `newUserLobbyColor` | This parameter specifies the user lobby color you want to change to. See [Color format](#Color-format) |
 
 #### Example
 
@@ -321,10 +304,10 @@ This message requests stopping your game
 
 ### `Error`
 
-| Parameters  | Description                                                            |
-| ----------- | ---------------------------------------------------------------------- |
-| `errorType` | This parameter specifies the error type. See [Error](Error)            |
-| `message`   | This parameter specifies the error message.                 (Optional) |
+| Parameters  | Description                                                                         |
+| ----------- | ----------------------------------------------------------------------------------- |
+| `errorType` | This parameter specifies the error type. See [Error types](#Error-types)            |
+| `message`   | This parameter specifies the error message.                              (Optional) |
 
 #### Example
 
@@ -519,25 +502,6 @@ This message signals a username being changed.
 }
 ```
 
-### `UserGameColorChanged`
-
-This message signals an user game color being changed.
-
-| Parameters     | Description                                       |
-| -------------- | ------------------------------------------------- |
-| `guid`         | This parameter specifies the user GUID.           |
-| `newGameColor` | This parameter specifies the new user game color. |
-
-#### Example:
-
-```json
-{
-    "type": "UserGameColorChanged",
-    "guid": "aeefe0df-900c-4bd5-9289-7db0d9d899ac",
-    "newGameColor": "Default"
-}
-```
-
 ### `UserLobbyColorChanged`
 
 This message signals an user lobby color being changed.
@@ -729,10 +693,10 @@ This message signals that the game has ended.
 
 This message signals an error.
 
-| Parameters  | Description                                                            |
-| ----------- | ---------------------------------------------------------------------- |
-| `errorType` | This parameter specifies the error type. See [Error](Error)            |
-| `message`   | This parameter specifies the error message.                 (Optional) |
+| Parameters  | Description                                                                        |
+| ----------- | ---------------------------------------------------------------------------------- |
+| `errorType` | This parameter specifies the error type. See [Error types](Error-types)            |
+| `message`   | This parameter specifies the error message.                             (Optional) |
 
 #### Example:
 
