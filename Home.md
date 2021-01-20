@@ -4,7 +4,7 @@
 
 ### `Authenticate`
 
-This message requests an authentication with the server.
+This message requests an authentification with the server.
 
 | Parameter | Description                                                                                        |
 | --------- | -------------------------------------------------------------------------------------------------- |
@@ -323,9 +323,9 @@ This message requests stopping your game
 
 ## Server to client
 
-### `AuthenticationAcknowledged`
+### `AuthentificationAcknowledged`
 
-This message acknowledges a client connection.
+This message acknowledges a client authentification.
 
 | Parameters | Description                                                                             |
 | ---------- | --------------------------------------------------------------------------------------- |
@@ -336,7 +336,7 @@ This message acknowledges a client connection.
 
 ```json
 {
-    "type": "AuthenticationAcknowledged",
+    "type": "AuthentificationAcknowledged",
     "guid": "aeefe0df-900c-4bd5-9289-7db0d9d899ac",
     "token": "HzkMoq7pZIKG38KMDCdjwS4lqsuuUY2r"
 }
