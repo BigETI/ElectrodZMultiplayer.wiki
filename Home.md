@@ -793,11 +793,16 @@ Entities describe objects in a game world, where they can be interacted with.
 
 ### Error types
 
-| Errors                    | Description                              |
-| ------------------------- | ---------------------------------------- |
-| `UnknownMessage`          | Unknown message error.                   |
-| `NotSupportedMessage`     | Message type is not supported.           |
-| `InvalidMessageParameter` | Invalid message parameter has been sent. |
+| Errors                    | Description                                                                     |
+| ------------------------- | ------------------------------------------------------------------------------- |
+| `UnknownMessage`          | Unknown message error.                                                          |
+| `MalformedMessage`        | This ewrror type is used when the received is malformed.                        |
+| `NotSupportedMessage`     | This error type is used when the message type is not supported.                 |
+| `InvalidMessageParameter` | This error type is used when a message contains invalid message parameters.     |
+| `InvalidMessageContext`   | This error type is used when a message has been recieved in an invalid context. |
+| `NotFound`                | This error type is used a requested entity has not been found.                  |
+| `Full`                    | This error type is used a requested entity is full.                             |
+| `InternalError`           | This error type is used when an internal error has occured.                     |
 
 ### Game actions
 
